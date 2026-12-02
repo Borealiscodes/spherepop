@@ -332,7 +332,7 @@ if __name__ == "__main__":
 * **European Commission.** (2026b, July 24). *Transparency obligations under Article 50 of the AI Act: Frequently asked questions*. [Digital Strategy](https://europa.eu)
 * **European Union.** (2024). Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50. *Official Journal of the European Union*. [Artificial Intelligence Act](https://artificialintelligenceact.eu)
 
-### Software, Repositories & Tools (Borealiscodes)
+### Software, Repositories & Tools (Borealiscodes/8bis/Standard Galactic)
 * **Borealiscodes.** (2026a–h). Software repositories and mathematical specifications hosted on GitHub, including *epistemic-substrate-lab*, *Trauma-Informed-Systems-Design*, *Witness-Substrate-Lab*, *jurisdiction-law-atlas*, *spherepop*, *g8t-plugin*, *kin.8b.is*, and *NDH-Sovereignty-Dejargoned*. [GitHub Profile](https://github.com)
 
 ### GitHub Copilot & Technical Documentation
