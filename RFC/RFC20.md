@@ -32,7 +32,7 @@ Despite these limits, modal truth lattices assist with:
 | **Enforcement & Safeguards** | Observational only; unable to prevent next-token hallucination or rate-distortion compression | Paired with deterministic external gates (e.g., `[UNESTABLISHED]` halts, ISO-8601 canonical timelines, and SHA-256 weight escrows) |
 
 ## 5. Conclusion
-Modal truth lattices operate as external cartographic overlays rather than native logical invariants. High-stakes documentation and verification require combining these probes with the white-box compositional framework of **RFC-0014** and `Witness-Substrate-Lab`. Full reference details and academic citations are available in the primary source document.
+Modal truth lattices operate as external cartographic overlays rather than native logical invariants. High-stakes documentation and verification require combining these probes with the white-box compositional framework of **RFC-0014** and `Witness-Substrate-Lab`.
 
 ## References (APA 7th Edition)
 
