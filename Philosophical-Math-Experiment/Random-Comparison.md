@@ -34,7 +34,11 @@ Notably, the `Stability_Map_anchor_v1_0.md` artifact resides inside an explicit 
 reference` directory within the `NDH-Harmony` repository. Its maintainers isolate it to prevent
 "altitude collapse" or "epistemic absorption" into operational clarity skeletons. Comparing these
 two systems reveals why constructive event logs and non-dual fixed points serve fundamentally
-different—yet complementary—roles in formal modeling and system architecture. ## 2. Mathematical Formalisms
+different—yet complementary—roles in formal modeling and system architecture.
+
+---
+
+## 2. Mathematical Formalisms
 While Spherepop is explicitly written as a formal calculus and `Stability_Map` is written as a
 phenomenological specification, both correspond to well-defined structures in abstract algebra,
 topology, and category theory.
