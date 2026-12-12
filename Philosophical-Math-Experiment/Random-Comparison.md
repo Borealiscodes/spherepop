@@ -1,5 +1,6 @@
 # Constructive History vs. Non-Dual Invariance: A Mathematical, Computational, and
 Philosophical Comparison of Spherepop and the Stability Map
+
 **Author:** Borealis Serenity Hedling & Google Gemini for the lulz
 **Date:** December 2026
 **Keywords:** Event-Sourced Mereology, Non-Dual Cognition, Free Monoids, Idempotent
