@@ -111,3 +111,30 @@ Ungrounded non-dual epistemics are valuable as **philosophical stress tests** th
 > * **Banach Fixed-Point Theorem** — Guarantees that any strict contraction mapping on a complete metric space converges to a single unique fixed point, explaining why unregularized recursive layers collapse distinct inputs into one uniform representation.
 > * **Effective Rank ($R_{\text{eff}}$)** — An entropy-based measure of a matrix's singular value spectrum that quantifies how many independent dimensions a neural layer actively uses before collapsing into a single dominant direction.
 > * **Hausdorff Separation** — A topological property ensuring any two distinct points can be isolated by disjoint open neighborhoods, which is required for a neural network to map different inputs to distinct outputs.
+
+
+## References
+
+### Primary Artifacts Analyzed
+
+Comparative Systems Note. (2026). *Constructive history vs. non-dual invariance: A mathematical, computational, and philosophical comparison of Spherepop and the Stability Map* [Markdown manuscript]. GitHub. https://github.com
+
+Hedling, B. S. (2026). *Non-dual epistemic architectures and geometric stabilization in high-dimensional transformer systems (v3.1)* [Preprint]. Zenodo. https://doi.org
+
+---
+
+### Foundational Mathematical & Machine Learning Literature
+
+Banach, S. (1922). Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales [On operations in abstract sets and their application to integral equations]. *Fundamenta Mathematicae*, *3*(1), 133–181. https://doi.org
+
+Dong, Y., Cordonnier, J.-B., & Loukas, A. (2021). Attention is not all you need: Pure attention loses rank doubly exponentially with depth. In M. Meila & T. Zhang (Eds.), *Proceedings of the 38th International Conference on Machine Learning* (Vol. 139, pp. 2793–2803). PMLR. https://mlr.press
+
+Howie, J. M. (1995). *Fundamentals of semigroup theory*. Oxford University Press.
+
+Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, *5*(3), 183–191. https://doi.org
+
+Munkres, J. R. (2000). *Topology* (2nd ed.). Prentice Hall.
+
+Roy, O., & Vetterli, M. (2007). The effective rank: A measure of effective dimensionality. In *Proceedings of the 15th European Signal Processing Conference (EUSIPCO)* (pp. 606–610). IEEE. https://doi.org/10.5281/zenodo.40328
+
+Scott, D. S. (1982). Lectures on a mathematical theory of computation. In M. Broy & G. Schmidt (Eds.), *Theoretical foundations of programming methodology* (pp. 145–292). D. Reidel Publishing Company. https://doi.org
