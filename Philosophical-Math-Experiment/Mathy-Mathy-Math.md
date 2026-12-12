@@ -1,5 +1,5 @@
 # Topological Degeneracy and Spectral Collapse in Ungrounded Non-Dual Neural Architectures
-
+**Author:** Borealis Serenity Hedling & Google Gemini for the lulz
 **Date:** December 2026  
 **Keywords:** Non-Dual Epistemics, Spectral Collapse, Contraction Mappings, Topological Degeneracy, Algebraic Provenance, Transformer Dynamics  
 
